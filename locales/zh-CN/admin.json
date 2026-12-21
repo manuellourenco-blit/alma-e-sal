@@ -1,0 +1,67 @@
+{
+  "title": "管理后台",
+  "subtitle": "Alma & Sal 餐厅综合管理系统",
+  "authRequired": "仅限 Alma & Sal 授权团队访问。",
+  "notAuthorized": "此账户没有管理员权限，请联系餐厅负责人。",
+  "tabs": {
+    "overview": "总览",
+    "reservations": "订座管理",
+    "orders": "外卖自取",
+    "menu": "菜单管理",
+    "translations": "语言与翻译管理",
+    "messages": "客户留言",
+    "settings": "品牌与 Instagram"
+  },
+  "overview": {
+    "reservationsTotal": "订座总数",
+    "pendingReservations": "待确认订座",
+    "menuItemsCount": "在售菜品",
+    "unreadMessages": "未读留言",
+    "translationCoverage": "翻译覆盖率",
+    "seedButton": "载入已核实的初始菜单",
+    "seedSuccess": "已将初始菜单写入数据库。"
+  },
+  "translations": {
+    "title": "语言与翻译管理",
+    "subtitle": "统一管理五种语言（PT、EN、ES、FR、简体中文），审核修改并实时发布。",
+    "defaultLanguage": "默认语言",
+    "activeLanguages": "启用语言",
+    "filterAll": "全部状态",
+    "statusTranslated": "已翻译",
+    "statusPending": "待处理",
+    "statusInReview": "审核中",
+    "statusPublished": "已发布",
+    "addKey": "新增翻译词条",
+    "autoTranslate": "自动翻译（PT → 5 种语言）",
+    "translating": "翻译中...",
+    "publish": "审核并发布",
+    "missingBadge": "缺失",
+    "reviewWarning": "发布自动翻译前，请务必核对价格、地址及商业信息。"
+  },
+  "menu": {
+    "addItem": "添加菜品",
+    "editItem": "编辑菜品",
+    "available": "供应中",
+    "unavailable": "已售罄",
+    "featured": "招牌推荐",
+    "price": "价格 (€)",
+    "category": "分类",
+    "imageUrl": "图片链接"
+  },
+  "settings": {
+    "brandName": "品牌名称",
+    "logoUrl": "徽标图片链接（可选）",
+    "logoHelp": "粘贴官方徽标图片链接以替换全站及应用中的默认文字徽标。",
+    "instagramUrl": "Instagram 主页",
+    "phone": "电话",
+    "whatsapp": "WhatsApp（含国家区号纯数字）",
+    "email": "电子邮箱",
+    "address": "地址",
+    "extractorTitle": "Instagram 智能提取器",
+    "extractorSubtitle": "粘贴 Instagram 帖子文案，自动生成五种语言的结构化菜品或内容。",
+    "extractorUrlPlaceholder": "Instagram 帖子或主页链接",
+    "extractorCaptionPlaceholder": "在此粘贴 Instagram 文案...",
+    "extractorButton": "提取并翻译为 5 种语言",
+    "saved": "设置已保存。"
+  }
+}

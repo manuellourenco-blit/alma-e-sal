@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "SÃO PEDRO DE SINTRA · PORTUGAL",
+    "kicker": "São Pedro de Sintra · Largo 1º de Dezembro, 26",
+    "title": "Sabores portugueses, en una cocina contemporánea.",
+    "subtitle": "Alma & Sal es un lugar para descubrir Portugal en la mesa — con calma, calidez y una cocina que respeta el origen de cada ingrediente.",
+    "verticalLabel": "COCINA PORTUGUESA CONTEMPORÁNEA.",
+    "ctaPrimary": "Reservar Mesa",
+    "ctaSecondary": "Conoce nuestra carta"
+  },
+  "facts": {
+    "ratingLabel": "Puntuación TheFork",
+    "ratingValue": "9,3 / 10",
+    "priceLabel": "Precio medio por persona",
+    "priceValue": "~19 €",
+    "addressLabel": "Dirección",
+    "addressValue": "Largo 1º de Dezembro, 26",
+    "hoursLabel": "Abierto",
+    "hoursValue": "Lun–Sáb · Almuerzo y Cena (Jue–Sáb)"
+  },
+  "featured": {
+    "kicker": "Destacados de la Carta",
+    "title": "Platos que definen la casa",
+    "subtitle": "Recetas portuguesas tradicionales reinterpretadas con técnica actual y respeto por el producto.",
+    "viewAll": "Ver carta completa"
+  },
+  "story": {
+    "kicker": "Nuestra Esencia",
+    "title": "Tradición en la mesa, ritmo contemporáneo",
+    "body": "En Alma & Sal celebramos la cocina portuguesa de confort con ligereza, cuidado y producto de temporada. Desde nuestro acogedor salón de piedra y madera hasta un servicio cercano, cada comida está pensada para disfrutarse sin prisas en São Pedro de Sintra.",
+    "cta": "Conoce nuestra historia"
+  },
+  "reviews": {
+    "kicker": "Reseñas Verificadas",
+    "title": "Lo que dicen nuestros clientes",
+    "source": "Resumen de reseñas públicas en TheFork",
+    "item1Quote": "Ambiente acogedor, rústico y tranquilo, con comida casera bien elaborada y un trato de cinco estrellas.",
+    "item1Author": "Reseña TheFork",
+    "item1Detail": "Ambiente y Servicio",
+    "item2Quote": "Excelente relación calidad-precio cerca del Largo de São Pedro, con aparcamiento gratuito cercano.",
+    "item2Author": "Reseña TheFork",
+    "item2Detail": "Calidad y Ubicación",
+    "item3Quote": "El crumble templado de fruta con helado y canela y el pato al horno fueron memorables.",
+    "item3Author": "Reseña TheFork",
+    "item3Detail": "Gastronomía"
+  },
+  "instagram": {
+    "kicker": "Instagram Oficial",
+    "title": "Sigue el día a día de Alma & Sal",
+    "subtitle": "Sugerencias de temporada, platos recién salidos de cocina y momentos en nuestra sala de São Pedro de Sintra.",
+    "follow": "Seguir @restaurantealmasal"
+  },
+  "locationCta": {
+    "kicker": "Visítanos",
+    "title": "Te esperamos en Largo 1º de Dezembro",
+    "subtitle": "Aparcamiento gratuito disponible en el Largo de São Pedro y calles cercanas.",
+    "cta": "Reservar ahora"
+  }
+}

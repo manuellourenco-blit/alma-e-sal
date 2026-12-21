@@ -1,0 +1,36 @@
+{
+  "title": "Our Menu",
+  "subtitle": "Prices in Euros (VAT included at the legal rate). Please let our team know of any allergies or dietary requirements.",
+  "categories": {
+    "all": "All",
+    "starters": "Starters",
+    "fish": "Fish & Seafood",
+    "meat": "Meat",
+    "vegetarian": "Vegetarian",
+    "desserts": "Desserts",
+    "drinks": "Wines & Drinks"
+  },
+  "badges": {
+    "featured": "House signature",
+    "vegetarian": "Vegetarian",
+    "unavailable": "Sold out"
+  },
+  "bag": {
+    "title": "Takeaway Order",
+    "empty": "Your bag is empty. Add dishes from the menu to request pickup at the restaurant.",
+    "subtotal": "Estimated total",
+    "paymentNote": "Payment is made directly at the restaurant upon pickup.",
+    "pickupDate": "Pickup date",
+    "pickupTime": "Pickup time",
+    "guestName": "Full name",
+    "guestEmail": "Email",
+    "guestPhone": "Phone",
+    "notes": "Notes or allergies",
+    "submit": "Submit takeaway request",
+    "successTitle": "Order submitted",
+    "successBody": "Our team will confirm your pickup time by phone or email."
+  },
+  "reference": "Reference",
+  "favoriteAdded": "Saved to favorites",
+  "favoriteRemoved": "Removed from favorites"
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Admin Dashboard",
+  "subtitle": "Integrated management for Alma & Sal",
+  "authRequired": "Access restricted to authorized Alma & Sal team members.",
+  "notAuthorized": "This account does not have administrator permissions. Please contact the restaurant owner.",
+  "tabs": {
+    "overview": "Overview",
+    "reservations": "Reservations",
+    "orders": "Takeaway",
+    "menu": "Menu",
+    "translations": "Languages & Translations",
+    "messages": "Messages",
+    "settings": "Brand & Instagram"
+  },
+  "overview": {
+    "reservationsTotal": "Total reservations",
+    "pendingReservations": "Pending reservations",
+    "menuItemsCount": "Active dishes",
+    "unreadMessages": "Unread messages",
+    "translationCoverage": "Translation coverage",
+    "seedButton": "Load verified initial menu",
+    "seedSuccess": "Verified initial menu loaded into the database."
+  },
+  "translations": {
+    "title": "Language & Translation Management",
+    "subtitle": "Manage all five languages (PT, EN, ES, FR, 简体中文), review updates, and publish live overrides.",
+    "defaultLanguage": "Default language",
+    "activeLanguages": "Active languages",
+    "filterAll": "All statuses",
+    "statusTranslated": "Translated",
+    "statusPending": "Pending",
+    "statusInReview": "In Review",
+    "statusPublished": "Published",
+    "addKey": "New translation key",
+    "autoTranslate": "Auto-translate (PT → 5 languages)",
+    "translating": "Translating...",
+    "publish": "Approve & Publish",
+    "missingBadge": "Missing",
+    "reviewWarning": "Always review prices, addresses, and commercial copy before publishing automated translations."
+  },
+  "menu": {
+    "addItem": "Add dish",
+    "editItem": "Edit dish",
+    "available": "Available",
+    "unavailable": "Unavailable",
+    "featured": "Featured",
+    "price": "Price (€)",
+    "category": "Category",
+    "imageUrl": "Image URL"
+  },
+  "settings": {
+    "brandName": "Brand name",
+    "logoUrl": "Logo image URL (optional)",
+    "logoHelp": "Paste your official logo image URL to replace the typographic emblem across the site and app.",
+    "instagramUrl": "Instagram profile",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp (digits with country code)",
+    "email": "Email",
+    "address": "Address",
+    "extractorTitle": "Smart Instagram Extractor",
+    "extractorSubtitle": "Paste an Instagram post caption or text to automatically structure a dish or content across all 5 languages.",
+    "extractorUrlPlaceholder": "Instagram post or profile URL",
+    "extractorCaptionPlaceholder": "Paste the Instagram caption text here...",
+    "extractorButton": "Extract & translate to 5 languages",
+    "saved": "Settings saved successfully."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "brand": "Alma & Sal",
+  "tagline": "Portuguese flavors in a more contemporary kitchen",
+  "locationShort": "São Pedro de Sintra",
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "About",
+    "gallery": "Gallery",
+    "reservations": "Reservations",
+    "contact": "Contact",
+    "account": "Account",
+    "admin": "Admin",
+    "more": "More",
+    "saved": "Saved"
+  },
+  "actions": {
+    "reserveTable": "Book a Table",
+    "viewMenu": "View Menu",
+    "orderTakeaway": "Order Takeaway",
+    "addToBag": "Add",
+    "added": "Added",
+    "bag": "Order",
+    "whatsapp": "WhatsApp",
+    "call": "Call",
+    "email": "Email",
+    "instagram": "Instagram",
+    "directions": "Directions",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search dishes or ingredients...",
+    "signInGoogle": "Sign in with Google",
+    "signOut": "Sign Out",
+    "installApp": "Install App",
+    "installIOS": "Install on iPhone",
+    "share": "Share",
+    "copied": "Link copied",
+    "back": "Back",
+    "submit": "Submit"
+  },
+  "language": {
+    "label": "Language",
+    "autoDetected": "Language detected automatically"
+  },
+  "status": {
+    "loading": "Loading...",
+    "offline": "Offline mode — showing cached data",
+    "error": "Something went wrong. Please try again.",
+    "empty": "No results found.",
+    "openNow": "Open now",
+    "closedNow": "Currently closed",
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "seated": "Seated",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "ready": "Ready for pickup",
+    "new": "New",
+    "read": "Read",
+    "replied": "Replied"
+  },
+  "hours": {
+    "title": "Opening Hours",
+    "monWed": "Monday to Wednesday",
+    "monWedTime": "10:00 – 16:30",
+    "thuSat": "Thursday to Saturday",
+    "thuSatTime": "10:00 – 16:00 · 19:00 – 22:00",
+    "sunday": "Sunday",
+    "closed": "Closed",
+    "note": "Hours may vary on public holidays and special occasions."
+  },
+  "footer": {
+    "aboutText": "Contemporary Portuguese comfort cuisine in the historic heart of São Pedro de Sintra.",
+    "navigation": "Navigation",
+    "contactTitle": "Contact",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "rights": "© {{year}} Alma & Sal. All rights reserved."
+  },
+  "iosGuide": {
+    "title": "Install on iPhone or iPad",
+    "step1": "1. Tap the Share icon in the Safari toolbar.",
+    "step2": "2. Scroll down and select Add to Home Screen.",
+    "step3": "3. Tap Add to launch it like a native app."
+  }
+}

@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f1ede6;
+  --paper-light: #f7f4ee;
+  --paper-deep: #e6e0d6;
+  --ink: #292925;
+  --muted-ink: #6b6860;
+  --line: rgba(41, 41, 37, 0.16);
+  --clay: #a96f4d;
+  --clay-soft: #b98666;
+  --olive: #767b65;
+  --olive-deep: #4c5343;
+  --olive-dark: #343b2d;
+  --espresso: #1c1c17;
+  --espresso-soft: #23261e;
+}
+
+@theme {
+  --font-display: "Playfair Display", "Noto Sans SC", Georgia, serif;
+  --font-sans: "Manrope", "DM Sans", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  --font-zh: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+
+  --color-paper: #f1ede6;
+  --color-paper-light: #f7f4ee;
+  --color-paper-deep: #e6e0d6;
+  --color-ink: #292925;
+  --color-muted-ink: #6b6860;
+  --color-clay: #a96f4d;
+  --color-clay-soft: #b98666;
+  --color-olive: #767b65;
+  --color-olive-deep: #4c5343;
+  --color-olive-dark: #343b2d;
+  --color-espresso: #1c1c17;
+  --color-espresso-soft: #23261e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--paper);
+    color: var(--ink);
+  }
+
+  html[lang="zh-CN"] {
+    font-family: var(--font-zh);
+    letter-spacing: 0.015em;
+  }
+
+  html[lang="zh-CN"] .font-display {
+    font-family: var(--font-zh);
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Alma & Sal",
+  "description": "Restaurante de sabores portugueses numa cozinha mais contemporânea em São Pedro de Sintra. Website multilíngue (PT, EN, ES, FR, 简体中文), aplicação instalável PWA, reservas online, ementa digital e painel administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

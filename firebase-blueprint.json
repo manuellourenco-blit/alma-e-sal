@@ -1,0 +1,173 @@
+{
+  "entities": {
+    "MenuItem": {
+      "title": "MenuItem",
+      "description": "Multilingual dish or beverage item on the Alma & Sal menu.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "category": { "type": "string", "enum": ["starters", "fish", "meat", "vegetarian", "desserts", "drinks"] },
+        "priceEur": { "type": "number" },
+        "imageUrl": { "type": "string", "maxLength": 500 },
+        "featured": { "type": "boolean" },
+        "available": { "type": "boolean" },
+        "vegetarian": { "type": "boolean" },
+        "order": { "type": "number" },
+        "name": { "type": "object", "description": "Localized name map for pt, en, es, fr, zh-CN" },
+        "description": { "type": "object", "description": "Localized description map for pt, en, es, fr, zh-CN" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["category", "priceEur", "available", "name", "description"]
+    },
+    "Reservation": {
+      "title": "Reservation",
+      "description": "Online table reservation request at Alma & Sal.",
+      "type": "object",
+      "properties": {
+        "referenceCode": { "type": "string", "maxLength": 24, "pattern": "^[A-Z0-9\\-]+$" },
+        "userId": { "type": "string", "maxLength": 128 },
+        "guestName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "guestEmail": { "type": "string", "format": "email", "maxLength": 160 },
+        "guestPhone": { "type": "string", "minLength": 6, "maxLength": 40 },
+        "date": { "type": "string", "maxLength": 20, "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "time": { "type": "string", "maxLength": 10, "pattern": "^\\d{2}:\\d{2}$" },
+        "partySize": { "type": "number" },
+        "seating": { "type": "string", "enum": ["indoor", "terrace", "any"] },
+        "notes": { "type": "string", "maxLength": 500 },
+        "language": { "type": "string", "enum": ["pt", "en", "es", "fr", "zh-CN"] },
+        "status": { "type": "string", "enum": ["pending", "confirmed", "seated", "completed", "cancelled"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["referenceCode", "guestName", "guestEmail", "guestPhone", "date", "time", "partySize", "seating", "language", "status", "createdAt", "updatedAt"]
+    },
+    "TakeawayOrder": {
+      "title": "TakeawayOrder",
+      "description": "Pre-order / takeaway request submitted by a guest (payment handled directly at the restaurant).",
+      "type": "object",
+      "properties": {
+        "referenceCode": { "type": "string", "maxLength": 24, "pattern": "^[A-Z0-9\\-]+$" },
+        "userId": { "type": "string", "maxLength": 128 },
+        "guestName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "guestEmail": { "type": "string", "format": "email", "maxLength": 160 },
+        "guestPhone": { "type": "string", "minLength": 6, "maxLength": 40 },
+        "pickupDate": { "type": "string", "maxLength": 20 },
+        "pickupTime": { "type": "string", "maxLength": 10 },
+        "items": { "type": "array" },
+        "totalEur": { "type": "number" },
+        "notes": { "type": "string", "maxLength": 500 },
+        "language": { "type": "string", "enum": ["pt", "en", "es", "fr", "zh-CN"] },
+        "status": { "type": "string", "enum": ["pending", "confirmed", "ready", "completed", "cancelled"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["referenceCode", "guestName", "guestEmail", "guestPhone", "pickupDate", "pickupTime", "items", "totalEur", "language", "status", "createdAt", "updatedAt"]
+    },
+    "ContactMessage": {
+      "title": "ContactMessage",
+      "description": "Customer inquiry submitted via Contact page.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "email": { "type": "string", "format": "email", "maxLength": 160 },
+        "phone": { "type": "string", "maxLength": 40 },
+        "subject": { "type": "string", "maxLength": 160 },
+        "message": { "type": "string", "minLength": 5, "maxLength": 2000 },
+        "language": { "type": "string", "enum": ["pt", "en", "es", "fr", "zh-CN"] },
+        "status": { "type": "string", "enum": ["new", "read", "replied"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "email", "subject", "message", "language", "status", "createdAt"]
+    },
+    "TranslationOverride": {
+      "title": "TranslationOverride",
+      "description": "Admin-managed multilingual translation entry with review workflow.",
+      "type": "object",
+      "properties": {
+        "key": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "namespace": { "type": "string", "enum": ["common", "home", "menu", "pages", "admin"] },
+        "values": { "type": "object" },
+        "status": { "type": "string", "enum": ["translated", "pending", "in_review", "published"] },
+        "updatedBy": { "type": "string", "maxLength": 128 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["key", "namespace", "values", "status", "updatedAt"]
+    },
+    "SiteSettings": {
+      "title": "SiteSettings",
+      "description": "Public restaurant branding, contacts, and active language settings.",
+      "type": "object",
+      "properties": {
+        "brandName": { "type": "string", "maxLength": 80 },
+        "logoUrl": { "type": "string", "maxLength": 500 },
+        "instagramUrl": { "type": "string", "maxLength": 300 },
+        "phone": { "type": "string", "maxLength": 40 },
+        "whatsapp": { "type": "string", "maxLength": 40 },
+        "email": { "type": "string", "maxLength": 160 },
+        "address": { "type": "string", "maxLength": 240 },
+        "defaultLanguage": { "type": "string", "enum": ["pt", "en", "es", "fr", "zh-CN"] },
+        "enabledLanguages": { "type": "array" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["brandName", "phone", "email", "address", "defaultLanguage", "enabledLanguages"]
+    },
+    "UserPreference": {
+      "title": "UserPreference",
+      "description": "Signed-in guest favorite dishes and preferred language.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128 },
+        "preferredLanguage": { "type": "string", "enum": ["pt", "en", "es", "fr", "zh-CN"] },
+        "favoriteIds": { "type": "array" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "preferredLanguage", "favoriteIds", "updatedAt"]
+    },
+    "AdminRole": {
+      "title": "AdminRole",
+      "description": "Trusted admin/staff RBAC directory keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128 },
+        "email": { "type": "string", "maxLength": 160 },
+        "role": { "type": "string", "enum": ["admin", "manager", "staff"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "role"]
+    }
+  },
+  "firestore": {
+    "/menuItems/{itemId}": {
+      "schema": { "$ref": "#/entities/MenuItem" },
+      "description": "Publicly readable restaurant menu catalog; admin-writable."
+    },
+    "/reservations/{reservationId}": {
+      "schema": { "$ref": "#/entities/Reservation" },
+      "description": "Table reservations; publicly creatable with strict validation, readable by owner or admin."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/TakeawayOrder" },
+      "description": "Takeaway orders; publicly creatable with strict validation, readable by owner or admin."
+    },
+    "/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ContactMessage" },
+      "description": "Contact form inquiries; publicly creatable, readable/updatable by admin only."
+    },
+    "/translations/{translationId}": {
+      "schema": { "$ref": "#/entities/TranslationOverride" },
+      "description": "Multilingual overrides managed in admin; published docs readable publicly, all managed by admin."
+    },
+    "/settings/{settingId}": {
+      "schema": { "$ref": "#/entities/SiteSettings" },
+      "description": "Public restaurant site settings (contact info, logo URL, enabled languages); writable by admin."
+    },
+    "/users/{userId}/preferences/{prefId}": {
+      "schema": { "$ref": "#/entities/UserPreference" },
+      "description": "Private user favorites and language preference isolated per UID."
+    },
+    "/admins/{uid}": {
+      "schema": { "$ref": "#/entities/AdminRole" },
+      "description": "Admin RBAC directory; read-only to self or admins, managed by admins."
+    }
+  }
+}

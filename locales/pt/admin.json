@@ -1,0 +1,67 @@
+{
+  "title": "Painel Administrativo",
+  "subtitle": "Gestão integrada do restaurante Alma & Sal",
+  "authRequired": "Acesso reservado à equipa autorizada do Alma & Sal.",
+  "notAuthorized": "Esta conta não tem permissões de administração. Contacte o responsável do restaurante.",
+  "tabs": {
+    "overview": "Resumo",
+    "reservations": "Reservas",
+    "orders": "Take-away",
+    "menu": "Ementa",
+    "translations": "Gestão de Idiomas e Traduções",
+    "messages": "Mensagens",
+    "settings": "Identidade e Instagram"
+  },
+  "overview": {
+    "reservationsTotal": "Total de reservas",
+    "pendingReservations": "Reservas pendentes",
+    "menuItemsCount": "Pratos ativos",
+    "unreadMessages": "Mensagens por ler",
+    "translationCoverage": "Cobertura de tradução",
+    "seedButton": "Carregar ementa inicial verificada",
+    "seedSuccess": "Ementa inicial carregada com sucesso na base de dados."
+  },
+  "translations": {
+    "title": "Gestão de Idiomas e Traduções",
+    "subtitle": "Gira os cinco idiomas (PT, EN, ES, FR, 简体中文), reveja alterações e publique traduções em tempo real.",
+    "defaultLanguage": "Idioma padrão",
+    "activeLanguages": "Idiomas ativos",
+    "filterAll": "Todos os estados",
+    "statusTranslated": "Traduzido",
+    "statusPending": "Pendente",
+    "statusInReview": "Em revisão",
+    "statusPublished": "Publicado",
+    "addKey": "Nova chave de tradução",
+    "autoTranslate": "Traduzir automaticamente (PT → 5 idiomas)",
+    "translating": "A traduzir...",
+    "publish": "Aprovar e Publicar",
+    "missingBadge": "Em falta",
+    "reviewWarning": "Revise sempre preços, moradas e informações comerciais antes de publicar traduções automáticas."
+  },
+  "menu": {
+    "addItem": "Adicionar prato",
+    "editItem": "Editar prato",
+    "available": "Disponível",
+    "unavailable": "Indisponível",
+    "featured": "Destaque",
+    "price": "Preço (€)",
+    "category": "Categoria",
+    "imageUrl": "URL da imagem"
+  },
+  "settings": {
+    "brandName": "Nome da marca",
+    "logoUrl": "URL do logótipo (opcional)",
+    "logoHelp": "Cole o URL da imagem oficial do logótipo para substituir o emblema tipográfico em todo o site e aplicação.",
+    "instagramUrl": "Perfil do Instagram",
+    "phone": "Telefone",
+    "whatsapp": "WhatsApp (apenas dígitos com indicativo)",
+    "email": "Email",
+    "address": "Morada",
+    "extractorTitle": "Extrator Inteligente do Instagram",
+    "extractorSubtitle": "Cole a legenda ou texto de uma publicação do Instagram para estruturar automaticamente um prato ou conteúdo nos 5 idiomas.",
+    "extractorUrlPlaceholder": "Link da publicação ou perfil do Instagram",
+    "extractorCaptionPlaceholder": "Cole aqui a legenda da publicação do Instagram...",
+    "extractorButton": "Extrair e traduzir para 5 idiomas",
+    "saved": "Definições guardadas com sucesso."
+  }
+}

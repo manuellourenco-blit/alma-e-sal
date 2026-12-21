@@ -1,0 +1,286 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Hardened Global Primitives ---
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isBootstrappedAdmin() {
+      return isVerified() && request.auth.token.email == 'laurianapedro27@gmail.com';
+    }
+
+    function isAdmin() {
+      return isBootstrappedAdmin() ||
+        (isVerified() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)));
+    }
+
+    function isValidLang(lang) {
+      return lang is string && lang in ['pt', 'en', 'es', 'fr', 'zh-CN'];
+    }
+
+    function isValidLocalizedMap(m) {
+      return m is map
+        && m.keys().hasAll(['pt'])
+        && m.keys().hasOnly(['pt', 'en', 'es', 'fr', 'zh-CN'])
+        && m.pt is string && m.pt.size() <= 1000
+        && (!('en' in m) || (m.en is string && m.en.size() <= 1000))
+        && (!('es' in m) || (m.es is string && m.es.size() <= 1000))
+        && (!('fr' in m) || (m.fr is string && m.fr.size() <= 1000))
+        && (!('zh-CN' in m) || (m['zh-CN'] is string && m['zh-CN'].size() <= 1000));
+    }
+
+    function isValidEmail(email) {
+      return email is string && email.size() >= 5 && email.size() <= 160 && email.matches('^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$');
+    }
+
+    // --- Validation Blueprints ---
+    function isValidMenuItem(data) {
+      return data.keys().hasAll(['category', 'priceEur', 'available', 'featured', 'order', 'name', 'description'])
+        && data.keys().hasOnly(['id', 'category', 'priceEur', 'imageUrl', 'featured', 'available', 'vegetarian', 'order', 'name', 'description', 'updatedAt'])
+        && data.category in ['starters', 'fish', 'meat', 'vegetarian', 'desserts', 'drinks']
+        && data.priceEur is number && data.priceEur >= 0 && data.priceEur <= 5000
+        && data.available is bool
+        && data.featured is bool
+        && (!('vegetarian' in data) || data.vegetarian is bool)
+        && data.order is number && data.order >= 0 && data.order <= 10000
+        && (!('id' in data) || isValidId(data.id))
+        && (!('imageUrl' in data) || (data.imageUrl is string && data.imageUrl.size() <= 500))
+        && isValidLocalizedMap(data.name)
+        && isValidLocalizedMap(data.description)
+        && (!('updatedAt' in data) || data.updatedAt is timestamp || (data.updatedAt is string && data.updatedAt.size() <= 40));
+    }
+
+    function isValidReservation(data) {
+      return data.keys().hasAll(['referenceCode', 'guestName', 'guestEmail', 'guestPhone', 'date', 'time', 'partySize', 'seating', 'notes', 'language', 'status', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['referenceCode', 'userId', 'guestName', 'guestEmail', 'guestPhone', 'date', 'time', 'partySize', 'seating', 'notes', 'language', 'status', 'createdAt', 'updatedAt'])
+        && data.referenceCode is string && data.referenceCode.size() >= 4 && data.referenceCode.size() <= 24 && data.referenceCode.matches('^[A-Z0-9\\-]+$')
+        && (!('userId' in data) || (data.userId is string && data.userId.size() <= 128))
+        && data.guestName is string && data.guestName.size() >= 2 && data.guestName.size() <= 120
+        && isValidEmail(data.guestEmail)
+        && data.guestPhone is string && data.guestPhone.size() >= 6 && data.guestPhone.size() <= 40
+        && data.date is string && data.date.matches('^\\d{4}-\\d{2}-\\d{2}$')
+        && data.time is string && data.time.matches('^\\d{2}:\\d{2}$')
+        && data.partySize is number && data.partySize >= 1 && data.partySize <= 20
+        && data.seating in ['indoor', 'terrace', 'any']
+        && data.notes is string && data.notes.size() <= 500
+        && isValidLang(data.language)
+        && data.status in ['pending', 'confirmed', 'seated', 'completed', 'cancelled']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidOrder(data) {
+      return data.keys().hasAll(['referenceCode', 'guestName', 'guestEmail', 'guestPhone', 'pickupDate', 'pickupTime', 'items', 'totalEur', 'notes', 'language', 'status', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['referenceCode', 'userId', 'guestName', 'guestEmail', 'guestPhone', 'pickupDate', 'pickupTime', 'items', 'totalEur', 'notes', 'language', 'status', 'createdAt', 'updatedAt'])
+        && data.referenceCode is string && data.referenceCode.size() >= 4 && data.referenceCode.size() <= 24 && data.referenceCode.matches('^[A-Z0-9\\-]+$')
+        && (!('userId' in data) || (data.userId is string && data.userId.size() <= 128))
+        && data.guestName is string && data.guestName.size() >= 2 && data.guestName.size() <= 120
+        && isValidEmail(data.guestEmail)
+        && data.guestPhone is string && data.guestPhone.size() >= 6 && data.guestPhone.size() <= 40
+        && data.pickupDate is string && data.pickupDate.matches('^\\d{4}-\\d{2}-\\d{2}$')
+        && data.pickupTime is string && data.pickupTime.matches('^\\d{2}:\\d{2}$')
+        && data.items is list && data.items.size() > 0 && data.items.size() <= 30 && data.items[0] is map
+        && data.totalEur is number && data.totalEur >= 0 && data.totalEur <= 5000
+        && data.notes is string && data.notes.size() <= 500
+        && isValidLang(data.language)
+        && data.status in ['pending', 'confirmed', 'ready', 'completed', 'cancelled']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidMessage(data) {
+      return data.keys().hasAll(['name', 'email', 'phone', 'subject', 'message', 'language', 'status', 'createdAt'])
+        && data.keys().hasOnly(['name', 'email', 'phone', 'subject', 'message', 'language', 'status', 'createdAt'])
+        && data.name is string && data.name.size() >= 2 && data.name.size() <= 120
+        && isValidEmail(data.email)
+        && data.phone is string && data.phone.size() <= 40
+        && data.subject is string && data.subject.size() >= 2 && data.subject.size() <= 160
+        && data.message is string && data.message.size() >= 5 && data.message.size() <= 2000
+        && isValidLang(data.language)
+        && data.status in ['new', 'read', 'replied']
+        && data.createdAt is timestamp;
+    }
+
+    function isValidTranslation(data) {
+      return data.keys().hasAll(['key', 'namespace', 'values', 'status', 'updatedAt'])
+        && data.keys().hasOnly(['key', 'namespace', 'values', 'status', 'updatedBy', 'updatedAt'])
+        && data.key is string && data.key.size() >= 1 && data.key.size() <= 160
+        && data.namespace in ['common', 'home', 'menu', 'pages', 'admin']
+        && isValidLocalizedMap(data.values)
+        && data.status in ['translated', 'pending', 'in_review', 'published']
+        && (!('updatedBy' in data) || (data.updatedBy is string && data.updatedBy.size() <= 128))
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidSettings(data) {
+      return data.keys().hasAll(['brandName', 'logoUrl', 'instagramUrl', 'phone', 'whatsapp', 'email', 'address', 'defaultLanguage', 'enabledLanguages', 'updatedAt'])
+        && data.keys().hasOnly(['brandName', 'logoUrl', 'instagramUrl', 'phone', 'whatsapp', 'email', 'address', 'defaultLanguage', 'enabledLanguages', 'updatedAt'])
+        && data.brandName is string && data.brandName.size() >= 1 && data.brandName.size() <= 80
+        && data.logoUrl is string && data.logoUrl.size() <= 500
+        && data.instagramUrl is string && data.instagramUrl.size() <= 300
+        && data.phone is string && data.phone.size() <= 40
+        && data.whatsapp is string && data.whatsapp.size() <= 40
+        && isValidEmail(data.email)
+        && data.address is string && data.address.size() <= 240
+        && isValidLang(data.defaultLanguage)
+        && data.enabledLanguages is list && data.enabledLanguages.size() >= 1 && data.enabledLanguages.size() <= 5
+        && data.enabledLanguages.hasOnly(['pt', 'en', 'es', 'fr', 'zh-CN'])
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidUserPref(data, uid) {
+      return data.keys().hasAll(['userId', 'preferredLanguage', 'favoriteIds', 'updatedAt'])
+        && data.keys().hasOnly(['userId', 'preferredLanguage', 'favoriteIds', 'updatedAt'])
+        && data.userId == uid
+        && isValidLang(data.preferredLanguage)
+        && data.favoriteIds is list && data.favoriteIds.size() <= 50
+        && (data.favoriteIds.size() == 0 || data.favoriteIds[0] is string)
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAdminRole(data, uid) {
+      return data.keys().hasAll(['uid', 'role'])
+        && data.keys().hasOnly(['uid', 'email', 'role', 'createdAt'])
+        && data.uid == uid
+        && data.role in ['admin', 'manager', 'staff']
+        && (!('email' in data) || isValidEmail(data.email))
+        && (!('createdAt' in data) || data.createdAt is timestamp);
+    }
+
+    // --- Collection Rules ---
+
+    // Public catalog: menu items
+    match /menuItems/{itemId} {
+      allow get: if isValidId(itemId);
+      allow list: if true;
+      allow create: if isValidId(itemId) && isAdmin() && isValidMenuItem(incoming());
+      allow update: if isValidId(itemId) && isAdmin() && isValidMenuItem(incoming())
+        && incoming().diff(existing()).affectedKeys().hasOnly(['category', 'priceEur', 'imageUrl', 'featured', 'available', 'vegetarian', 'order', 'name', 'description', 'updatedAt']);
+      allow delete: if isValidId(itemId) && isAdmin();
+    }
+
+    // Reservations (contains guest PII: strictly isolated)
+    match /reservations/{reservationId} {
+      allow get: if isValidId(reservationId) && (isAdmin() || (isSignedIn() && existing().userId == request.auth.uid));
+      allow list: if isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid);
+      allow create: if isValidId(reservationId)
+        && isValidReservation(incoming())
+        && incoming().status == 'pending'
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && (!('userId' in incoming()) || (isSignedIn() && incoming().userId == request.auth.uid));
+      allow update: if isValidId(reservationId) && isValidReservation(incoming()) && (
+        (isAdmin() && incoming().createdAt == existing().createdAt && incoming().referenceCode == existing().referenceCode && incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['status', 'notes', 'date', 'time', 'partySize', 'seating', 'updatedAt'])) ||
+        (isSignedIn() && existing().userId == request.auth.uid
+          && !(existing().status in ['completed', 'cancelled'])
+          && incoming().status == 'cancelled'
+          && incoming().createdAt == existing().createdAt
+          && incoming().referenceCode == existing().referenceCode
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt']))
+      );
+      allow delete: if isValidId(reservationId) && isAdmin();
+    }
+
+    // Takeaway orders (contains guest PII: strictly isolated)
+    match /orders/{orderId} {
+      allow get: if isValidId(orderId) && (isAdmin() || (isSignedIn() && existing().userId == request.auth.uid));
+      allow list: if isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid);
+      allow create: if isValidId(orderId)
+        && isValidOrder(incoming())
+        && incoming().status == 'pending'
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && (!('userId' in incoming()) || (isSignedIn() && incoming().userId == request.auth.uid));
+      allow update: if isValidId(orderId) && isValidOrder(incoming()) && isAdmin()
+        && incoming().createdAt == existing().createdAt
+        && incoming().referenceCode == existing().referenceCode
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'notes', 'updatedAt']);
+      allow delete: if isValidId(orderId) && isAdmin();
+    }
+
+    // Contact messages (write-only for public, read/manage for admin)
+    match /messages/{messageId} {
+      allow get: if isValidId(messageId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(messageId)
+        && isValidMessage(incoming())
+        && incoming().status == 'new'
+        && incoming().createdAt == request.time;
+      allow update: if isValidId(messageId) && isValidMessage(incoming()) && isAdmin()
+        && incoming().createdAt == existing().createdAt
+        && incoming().diff(existing()).affectedKeys().hasOnly(['status']);
+      allow delete: if isValidId(messageId) && isAdmin();
+    }
+
+    // Multilingual translation overrides
+    match /translations/{translationId} {
+      allow get: if isValidId(translationId) && (isAdmin() || existing().status == 'published');
+      allow list: if isAdmin() || resource.data.status == 'published';
+      allow create: if isValidId(translationId) && isAdmin()
+        && isValidTranslation(incoming())
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(translationId) && isAdmin()
+        && isValidTranslation(incoming())
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['key', 'namespace', 'values', 'status', 'updatedBy', 'updatedAt']);
+      allow delete: if isValidId(translationId) && isAdmin();
+    }
+
+    // Site settings (public read, admin write)
+    match /settings/{settingId} {
+      allow get: if isValidId(settingId);
+      allow list: if false;
+      allow create: if isValidId(settingId) && isAdmin() && isValidSettings(incoming()) && incoming().updatedAt == request.time;
+      allow update: if isValidId(settingId) && isAdmin() && isValidSettings(incoming()) && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['brandName', 'logoUrl', 'instagramUrl', 'phone', 'whatsapp', 'email', 'address', 'defaultLanguage', 'enabledLanguages', 'updatedAt']);
+      allow delete: if false;
+    }
+
+    // Private user preferences (strictly isolated to owner UID)
+    match /users/{userId}/preferences/{prefId} {
+      allow get: if isValidId(userId) && isValidId(prefId) && isSignedIn() && request.auth.uid == userId;
+      allow list: if isSignedIn() && resource.data.userId == request.auth.uid;
+      allow create: if isValidId(userId) && isValidId(prefId) && isSignedIn() && request.auth.uid == userId
+        && isValidUserPref(incoming(), userId) && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId) && isValidId(prefId) && isSignedIn() && request.auth.uid == userId
+        && isValidUserPref(incoming(), userId) && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['preferredLanguage', 'favoriteIds', 'updatedAt']);
+      allow delete: if isValidId(userId) && isValidId(prefId) && isSignedIn() && request.auth.uid == userId;
+    }
+
+    // Admin RBAC directory
+    match /admins/{uid} {
+      allow get: if isValidId(uid) && (isAdmin() || (isSignedIn() && request.auth.uid == uid));
+      allow list: if isAdmin();
+      allow create: if isValidId(uid) && isBootstrappedAdmin() && isValidAdminRole(incoming(), uid);
+      allow update: if isValidId(uid) && isBootstrappedAdmin() && isValidAdminRole(incoming(), uid)
+        && incoming().diff(existing()).affectedKeys().hasOnly(['email', 'role']);
+      allow delete: if isValidId(uid) && isBootstrappedAdmin();
+    }
+  }
+}

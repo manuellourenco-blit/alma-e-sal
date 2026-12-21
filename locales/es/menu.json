@@ -1,0 +1,36 @@
+{
+  "title": "Nuestra Carta",
+  "subtitle": "Precios en euros (IVA incluido). Informe al equipo sobre alergias o intolerancias alimentarias.",
+  "categories": {
+    "all": "Todos",
+    "starters": "Entrantes",
+    "fish": "Pescados",
+    "meat": "Carnes",
+    "vegetarian": "Vegetariano",
+    "desserts": "Postres",
+    "drinks": "Vinos y Bebidas"
+  },
+  "badges": {
+    "featured": "Sugerencia de la casa",
+    "vegetarian": "Vegetariano",
+    "unavailable": "Agotado"
+  },
+  "bag": {
+    "title": "Pedido para llevar",
+    "empty": "Tu pedido está vacío. Añade platos de la carta para recoger en el restaurante.",
+    "subtotal": "Total estimado",
+    "paymentNote": "El pago se realiza directamente en el restaurante al recoger el pedido.",
+    "pickupDate": "Fecha de recogida",
+    "pickupTime": "Hora de recogida",
+    "guestName": "Nombre completo",
+    "guestEmail": "Correo electrónico",
+    "guestPhone": "Teléfono",
+    "notes": "Notas o alergias",
+    "submit": "Enviar pedido para llevar",
+    "successTitle": "Pedido registrado",
+    "successBody": "Nuestro equipo confirmará la hora de recogida por teléfono o correo."
+  },
+  "reference": "Referencia",
+  "favoriteAdded": "Guardado en favoritos",
+  "favoriteRemoved": "Eliminado de favoritos"
+}

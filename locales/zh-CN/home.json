@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "辛特拉圣佩德罗 · 葡萄牙",
+    "kicker": "辛特拉圣佩德罗 · Largo 1º de Dezembro, 26",
+    "title": "葡萄牙风味，当代料理演绎。",
+    "subtitle": "在 Alma & Sal，放慢脚步品味餐桌上的葡萄牙——以温暖与诚意，尊重每一种食材的本源。",
+    "verticalLabel": "当代葡萄牙料理。",
+    "ctaPrimary": "在线订座",
+    "ctaSecondary": "探索我们的菜单"
+  },
+  "facts": {
+    "ratingLabel": "TheFork 评分",
+    "ratingValue": "9.3 / 10",
+    "priceLabel": "人均消费",
+    "priceValue": "约 €19",
+    "addressLabel": "地址",
+    "addressValue": "Largo 1º de Dezembro, 26",
+    "hoursLabel": "营业时间",
+    "hoursValue": "周一至周六 · 午餐及晚餐（周四至六）"
+  },
+  "featured": {
+    "kicker": "主厨推荐",
+    "title": "餐厅招牌菜品",
+    "subtitle": "以现代精致手法重塑传统葡萄牙家常风味，尊重每一种食材的本真。",
+    "viewAll": "查看完整菜单"
+  },
+  "story": {
+    "kicker": "餐厅理念",
+    "title": "传统入席，当代节奏",
+    "body": "在 Alma & Sal，我们以轻盈细腻的当代烹调呈现令人安心的葡萄牙风味。石墙与原木营造出安静舒适的用餐空间，搭配亲切细致的服务，让您在辛特拉圣佩德罗放慢脚步，尽享一餐。",
+    "cta": "了解我们的故事"
+  },
+  "reviews": {
+    "kicker": "真实评价",
+    "title": "食客口碑",
+    "source": "摘自 TheFork 公开顾客评价",
+    "item1Quote": "环境温馨、质朴而宁静，家常风味烹制得非常用心，服务细致周到。",
+    "item1Author": "TheFork 评价",
+    "item1Detail": "环境与服务",
+    "item2Quote": "靠近圣佩德罗广场，性价比极高，周边停车也很方便。",
+    "item2Author": "TheFork 评价",
+    "item2Detail": "性价比与位置",
+    "item3Quote": "温热水果酥配香草冰淇淋和肉桂，以及烤鸭饭都令人回味无穷。",
+    "item3Author": "TheFork 评价",
+    "item3Detail": "菜品风味"
+  },
+  "instagram": {
+    "kicker": "官方 Instagram",
+    "title": "关注 Alma & Sal 的日常",
+    "subtitle": "时令新菜、现做佳肴与辛特拉圣佩德罗餐厅的温暖瞬间。",
+    "follow": "关注 @restaurantealmasal"
+  },
+  "locationCta": {
+    "kicker": "欢迎光临",
+    "title": "我们在 Largo 1º de Dezembro 静候您的到来",
+    "subtitle": "圣佩德罗广场及周边街道提供免费停车位。",
+    "cta": "立即订座"
+  }
+}

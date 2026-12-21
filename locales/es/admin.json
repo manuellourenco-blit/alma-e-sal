@@ -1,0 +1,67 @@
+{
+  "title": "Panel Administrativo",
+  "subtitle": "Gestión integrada de Alma & Sal",
+  "authRequired": "Acceso restringido al equipo autorizado de Alma & Sal.",
+  "notAuthorized": "Esta cuenta no dispone de permisos de administración.",
+  "tabs": {
+    "overview": "Resumen",
+    "reservations": "Reservas",
+    "orders": "Para llevar",
+    "menu": "Carta",
+    "translations": "Gestión de Idiomas y Traducciones",
+    "messages": "Mensajes",
+    "settings": "Identidad e Instagram"
+  },
+  "overview": {
+    "reservationsTotal": "Total de reservas",
+    "pendingReservations": "Reservas pendientes",
+    "menuItemsCount": "Platos activos",
+    "unreadMessages": "Mensajes sin leer",
+    "translationCoverage": "Cobertura de traducción",
+    "seedButton": "Cargar carta inicial verificada",
+    "seedSuccess": "Carta inicial cargada en la base de datos."
+  },
+  "translations": {
+    "title": "Gestión de Idiomas y Traducciones",
+    "subtitle": "Gestiona los cinco idiomas (PT, EN, ES, FR, 简体中文), revisa cambios y publica traducciones.",
+    "defaultLanguage": "Idioma predeterminado",
+    "activeLanguages": "Idiomas activos",
+    "filterAll": "Todos los estados",
+    "statusTranslated": "Traducido",
+    "statusPending": "Pendiente",
+    "statusInReview": "En revisión",
+    "statusPublished": "Publicado",
+    "addKey": "Nueva clave de traducción",
+    "autoTranslate": "Traducir automáticamente (PT → 5 idiomas)",
+    "translating": "Traduciendo...",
+    "publish": "Aprobar y Publicar",
+    "missingBadge": "Falta",
+    "reviewWarning": "Revisa siempre precios, direcciones y datos comerciales antes de publicar traducciones automáticas."
+  },
+  "menu": {
+    "addItem": "Añadir plato",
+    "editItem": "Editar plato",
+    "available": "Disponible",
+    "unavailable": "Agotado",
+    "featured": "Destacado",
+    "price": "Precio (€)",
+    "category": "Categoría",
+    "imageUrl": "URL de imagen"
+  },
+  "settings": {
+    "brandName": "Nombre de la marca",
+    "logoUrl": "URL del logotipo (opcional)",
+    "logoHelp": "Pega la URL de tu logotipo oficial para sustituir el emblema tipográfico.",
+    "instagramUrl": "Perfil de Instagram",
+    "phone": "Teléfono",
+    "whatsapp": "WhatsApp (dígitos con prefijo)",
+    "email": "Correo",
+    "address": "Dirección",
+    "extractorTitle": "Extractor Inteligente de Instagram",
+    "extractorSubtitle": "Pega el texto de una publicación de Instagram para estructurar un plato en los 5 idiomas.",
+    "extractorUrlPlaceholder": "Enlace del post o perfil de Instagram",
+    "extractorCaptionPlaceholder": "Pega aquí el texto de la publicación...",
+    "extractorButton": "Extraer y traducir a 5 idiomas",
+    "saved": "Ajustes guardados."
+  }
+}

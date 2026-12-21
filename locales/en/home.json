@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "SÃO PEDRO DE SINTRA · PORTUGAL",
+    "kicker": "São Pedro de Sintra · Largo 1º de Dezembro, 26",
+    "title": "Portuguese flavours, in a contemporary kitchen.",
+    "subtitle": "Alma & Sal is a place to discover Portugal at the table — with time, warmth and a kitchen that respects the origin of every ingredient.",
+    "verticalLabel": "CONTEMPORARY PORTUGUESE CUISINE.",
+    "ctaPrimary": "Book a Table",
+    "ctaSecondary": "Discover our menu"
+  },
+  "facts": {
+    "ratingLabel": "TheFork Rating",
+    "ratingValue": "9.3 / 10",
+    "priceLabel": "Average price per guest",
+    "priceValue": "~€19",
+    "addressLabel": "Address",
+    "addressValue": "Largo 1º de Dezembro, 26",
+    "hoursLabel": "Open",
+    "hoursValue": "Mon–Sat · Lunch & Dinner (Thu–Sat)"
+  },
+  "featured": {
+    "kicker": "Menu Highlights",
+    "title": "Dishes that define the house",
+    "subtitle": "Beloved Portuguese recipes reinterpreted with refined modern technique and respect for each ingredient.",
+    "viewAll": "View full menu"
+  },
+  "story": {
+    "kicker": "Our Essence",
+    "title": "Tradition at the table, contemporary rhythm",
+    "body": "At Alma & Sal we celebrate comforting Portuguese cuisine with lightness, care, and seasonal produce. From our welcoming stone-and-wood dining room to warm, attentive service, every meal is meant to be savored unhurriedly in São Pedro de Sintra.",
+    "cta": "Read our story"
+  },
+  "reviews": {
+    "kicker": "Verified Reviews",
+    "title": "What our guests say",
+    "source": "Summary of public guest reviews on TheFork",
+    "item1Quote": "Cozy, rustic, and peaceful setting with well-crafted homemade cooking and five-star service.",
+    "item1Author": "TheFork Review",
+    "item1Detail": "Atmosphere & Service",
+    "item2Quote": "Excellent value near Largo de São Pedro, with easy free parking nearby.",
+    "item2Author": "TheFork Review",
+    "item2Detail": "Value & Location",
+    "item3Quote": "The warm fruit crumble with ice cream and cinnamon and the oven-roasted duck were memorable.",
+    "item3Author": "TheFork Review",
+    "item3Detail": "Cuisine"
+  },
+  "instagram": {
+    "kicker": "Official Instagram",
+    "title": "Follow Alma & Sal every day",
+    "subtitle": "Seasonal specials, dishes fresh from the kitchen, and moments from our dining room in São Pedro de Sintra.",
+    "follow": "Follow @restaurantealmasal"
+  },
+  "locationCta": {
+    "kicker": "Visit Us",
+    "title": "We look forward to welcoming you at Largo 1º de Dezembro",
+    "subtitle": "Free parking is available at Largo de São Pedro and adjacent streets.",
+    "cta": "Reserve now"
+  }
+}

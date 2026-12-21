@@ -1,0 +1,36 @@
+{
+  "title": "Notre Carte",
+  "subtitle": "Prix en euros (TVA comprise). Merci de signaler toute allergie ou restriction alimentaire à notre équipe.",
+  "categories": {
+    "all": "Tout",
+    "starters": "Entrées",
+    "fish": "Poissons",
+    "meat": "Viandes",
+    "vegetarian": "Végétarien",
+    "desserts": "Desserts",
+    "drinks": "Vins & Boissons"
+  },
+  "badges": {
+    "featured": "Signature de la maison",
+    "vegetarian": "Végétarien",
+    "unavailable": "Épuisé"
+  },
+  "bag": {
+    "title": "Commande à emporter",
+    "empty": "Votre panier est vide. Ajoutez des plats pour un retrait au restaurant.",
+    "subtotal": "Total estimé",
+    "paymentNote": "Le règlement s'effectue directement au restaurant lors du retrait.",
+    "pickupDate": "Date de retrait",
+    "pickupTime": "Heure de retrait",
+    "guestName": "Nom complet",
+    "guestEmail": "E-mail",
+    "guestPhone": "Téléphone",
+    "notes": "Remarques ou allergies",
+    "submit": "Envoyer la commande à emporter",
+    "successTitle": "Commande enregistrée",
+    "successBody": "Notre équipe confirmera l'heure de retrait par téléphone ou e-mail."
+  },
+  "reference": "Référence",
+  "favoriteAdded": "Ajouté aux favoris",
+  "favoriteRemoved": "Retiré des favoris"
+}

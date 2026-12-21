@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "SÃO PEDRO DE SINTRA · PORTUGAL",
+    "kicker": "São Pedro de Sintra · Largo 1º de Dezembro, 26",
+    "title": "Saveurs portugaises, dans une cuisine contemporaine.",
+    "subtitle": "Alma & Sal est un lieu pour découvrir le Portugal à table — avec du temps, de la chaleur et une cuisine qui respecte l’origine de chaque ingrédient.",
+    "verticalLabel": "CUISINE PORTUGAISE CONTEMPORAINE.",
+    "ctaPrimary": "Réserver une table",
+    "ctaSecondary": "Découvrez notre carte"
+  },
+  "facts": {
+    "ratingLabel": "Note TheFork",
+    "ratingValue": "9,3 / 10",
+    "priceLabel": "Prix moyen par personne",
+    "priceValue": "~19 €",
+    "addressLabel": "Adresse",
+    "addressValue": "Largo 1º de Dezembro, 26",
+    "hoursLabel": "Ouvert",
+    "hoursValue": "Lun–Sam · Déjeuner et Dîner (Jeu–Sam)"
+  },
+  "featured": {
+    "kicker": "Sélection de la Carte",
+    "title": "Les plats signature de la maison",
+    "subtitle": "Des classiques portugais revisités avec finesse contemporaine et respect du produit.",
+    "viewAll": "Voir toute la carte"
+  },
+  "story": {
+    "kicker": "Notre Essence",
+    "title": "Tradition à table, allure contemporaine",
+    "body": "Chez Alma & Sal, nous célébrons la cuisine portugaise réconfortante avec légèreté et précision. De la salle chaleureuse en pierre et bois à l'accueil attentif, chaque repas se savoure sans hâte à São Pedro de Sintra.",
+    "cta": "Découvrir notre histoire"
+  },
+  "reviews": {
+    "kicker": "Avis Vérifiés",
+    "title": "Ce que disent nos convives",
+    "source": "Synthèse d'avis publics sur TheFork",
+    "item1Quote": "Cadre chaleureux, rustique et paisible, avec une cuisine maison savoureuse et un service cinq étoiles.",
+    "item1Author": "Avis TheFork",
+    "item1Detail": "Ambiance & Service",
+    "item2Quote": "Très bon rapport qualité-prix près du Largo de São Pedro, avec stationnement gratuit à proximité.",
+    "item2Author": "Avis TheFork",
+    "item2Detail": "Qualité & Situation",
+    "item3Quote": "Le crumble tiède aux fruits avec glace et cannelle et le canard au forno étaient inoubliables.",
+    "item3Author": "Avis TheFork",
+    "item3Detail": "Gastronomie"
+  },
+  "instagram": {
+    "kicker": "Instagram Officiel",
+    "title": "Suivez Alma & Sal au quotidien",
+    "subtitle": "Suggestions de saison, assiettes fraîchement dressées et instants de notre salle à São Pedro de Sintra.",
+    "follow": "Suivre @restaurantealmasal"
+  },
+  "locationCta": {
+    "kicker": "Nous rendre visite",
+    "title": "Nous vous attendons Largo 1º de Dezembro",
+    "subtitle": "Stationnement gratuit disponible sur le Largo de São Pedro et les rues voisines.",
+    "cta": "Réserver maintenant"
+  }
+}

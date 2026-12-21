@@ -1,0 +1,91 @@
+{
+  "brand": "Alma & Sal",
+  "tagline": "现代演绎的葡萄牙风味餐厅",
+  "locationShort": "辛特拉 · 圣佩德罗",
+  "nav": {
+    "home": "首页",
+    "menu": "菜单",
+    "about": "关于我们",
+    "gallery": "画廊",
+    "reservations": "订座",
+    "contact": "联系我们",
+    "account": "账户",
+    "admin": "管理后台",
+    "more": "更多",
+    "saved": "收藏"
+  },
+  "actions": {
+    "reserveTable": "在线订座",
+    "viewMenu": "查看菜单",
+    "orderTakeaway": "外卖自取",
+    "addToBag": "加入",
+    "added": "已加入",
+    "bag": "点单",
+    "whatsapp": "WhatsApp",
+    "call": "致电",
+    "email": "邮件",
+    "instagram": "Instagram",
+    "directions": "导航路线",
+    "close": "关闭",
+    "save": "保存",
+    "cancel": "取消",
+    "confirm": "确认",
+    "delete": "删除",
+    "edit": "编辑",
+    "search": "搜索菜品或食材（支持中文及葡文）...",
+    "signInGoogle": "使用 Google 登录",
+    "signOut": "退出登录",
+    "installApp": "安装应用",
+    "installIOS": "在 iPhone 上安装",
+    "share": "分享",
+    "copied": "链接已复制",
+    "back": "返回",
+    "submit": "提交"
+  },
+  "language": {
+    "label": "语言",
+    "autoDetected": "已自动检测您的语言"
+  },
+  "status": {
+    "loading": "加载中...",
+    "offline": "离线模式 — 正在显示缓存数据",
+    "error": "发生错误，请稍后重试。",
+    "empty": "未找到相关结果。",
+    "openNow": "营业中",
+    "closedNow": "目前休息",
+    "pending": "待确认",
+    "confirmed": "已确认",
+    "seated": "已入座",
+    "completed": "已完成",
+    "cancelled": "已取消",
+    "ready": "可供自取",
+    "new": "新消息",
+    "read": "已读",
+    "replied": "已回复"
+  },
+  "hours": {
+    "title": "营业时间",
+    "monWed": "周一至周三",
+    "monWedTime": "10:00 – 16:30",
+    "thuSat": "周四至周六",
+    "thuSatTime": "10:00 – 16:00 · 19:00 – 22:00",
+    "sunday": "周日",
+    "closed": "休息",
+    "note": "节假日或特别活动期间营业时间可能有所调整。"
+  },
+  "footer": {
+    "aboutText": "位于辛特拉圣佩德罗历史中心的现代葡萄牙风味与温情餐厅。",
+    "navigation": "导航",
+    "contactTitle": "联系方式",
+    "legal": "法律信息",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "rights": "© {{year}} Alma & Sal. 保留所有权利。"
+  },
+  "iosGuide": {
+    "title": "在 iPhone 或 iPad 上安装",
+    "step1": "1. 点击 Safari 底部工具栏的“分享”图标。",
+    "step2": "2. 向下滑动并选择“添加到主屏幕”。",
+    "step3": "3. 点击右上角“添加”，即可像原生应用一样启动。"
+  }
+}

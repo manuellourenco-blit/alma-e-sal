@@ -1,0 +1,91 @@
+{
+  "brand": "Alma & Sal",
+  "tagline": "Saveurs portugaises dans une cuisine plus contemporaine",
+  "locationShort": "São Pedro de Sintra",
+  "nav": {
+    "home": "Accueil",
+    "menu": "Carte",
+    "about": "À propos",
+    "gallery": "Galerie",
+    "reservations": "Réservations",
+    "contact": "Contact",
+    "account": "Compte",
+    "admin": "Administration",
+    "more": "Plus",
+    "saved": "Favoris"
+  },
+  "actions": {
+    "reserveTable": "Réserver une table",
+    "viewMenu": "Voir la carte",
+    "orderTakeaway": "Commander à emporter",
+    "addToBag": "Ajouter",
+    "added": "Ajouté",
+    "bag": "Commande",
+    "whatsapp": "WhatsApp",
+    "call": "Appeler",
+    "email": "E-mail",
+    "instagram": "Instagram",
+    "directions": "Itinéraire",
+    "close": "Fermer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "search": "Rechercher des plats ou ingrédients...",
+    "signInGoogle": "Se connecter avec Google",
+    "signOut": "Se déconnecter",
+    "installApp": "Installer l'application",
+    "installIOS": "Installer sur iPhone",
+    "share": "Partager",
+    "copied": "Lien copié",
+    "back": "Retour",
+    "submit": "Envoyer"
+  },
+  "language": {
+    "label": "Langue",
+    "autoDetected": "Langue détectée automatiquement"
+  },
+  "status": {
+    "loading": "Chargement...",
+    "offline": "Mode hors ligne — données en cache affichées",
+    "error": "Une erreur est survenue. Veuillez réessayer.",
+    "empty": "Aucun résultat trouvé.",
+    "openNow": "Ouvert maintenant",
+    "closedNow": "Fermé actuellement",
+    "pending": "En attente",
+    "confirmed": "Confirmée",
+    "seated": "À table",
+    "completed": "Terminée",
+    "cancelled": "Annulée",
+    "ready": "Prêt à emporter",
+    "new": "Nouveau",
+    "read": "Lu",
+    "replied": "Répondu"
+  },
+  "hours": {
+    "title": "Horaires d'ouverture",
+    "monWed": "Lundi au Mercredi",
+    "monWedTime": "10h00 – 16h30",
+    "thuSat": "Jeudi au Samedi",
+    "thuSatTime": "10h00 – 16h00 · 19h00 – 22h00",
+    "sunday": "Dimanche",
+    "closed": "Fermé",
+    "note": "Horaires susceptibles d'évoluer les jours fériés."
+  },
+  "footer": {
+    "aboutText": "Cuisine portugaise contemporaine et chaleureuse au cœur historique de São Pedro de Sintra.",
+    "navigation": "Navigation",
+    "contactTitle": "Contact",
+    "legal": "Mentions légales",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions générales",
+    "rights": "© {{year}} Alma & Sal. Tous droits réservés."
+  },
+  "iosGuide": {
+    "title": "Installer sur iPhone ou iPad",
+    "step1": "1. Touchez l'icône Partager dans Safari.",
+    "step2": "2. Faites défiler et choisissez Sur l'écran d'accueil.",
+    "step3": "3. Touchez Ajouter pour ouvrir comme une application."
+  }
+}

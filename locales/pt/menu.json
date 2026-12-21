@@ -1,0 +1,36 @@
+{
+  "title": "A Nossa Ementa",
+  "subtitle": "Preços em euros (IVA incluído à taxa legal em vigor). Informe a equipa sobre alergias ou restrições alimentares.",
+  "categories": {
+    "all": "Todos",
+    "starters": "Entradas",
+    "fish": "Peixe",
+    "meat": "Carne",
+    "vegetarian": "Vegetariano",
+    "desserts": "Sobremesas",
+    "drinks": "Vinhos e Bebidas"
+  },
+  "badges": {
+    "featured": "Sugestão da casa",
+    "vegetarian": "Vegetariano",
+    "unavailable": "Esgotado"
+  },
+  "bag": {
+    "title": "Pedido Take-away",
+    "empty": "O seu pedido está vazio. Adicione pratos da ementa para encomendar levantamento no restaurante.",
+    "subtotal": "Total estimado",
+    "paymentNote": "Pagamento efetuado diretamente no restaurante no momento do levantamento.",
+    "pickupDate": "Data de levantamento",
+    "pickupTime": "Hora de levantamento",
+    "guestName": "Nome completo",
+    "guestEmail": "Email",
+    "guestPhone": "Telefone",
+    "notes": "Observações ou alergias",
+    "submit": "Enviar pedido de take-away",
+    "successTitle": "Pedido registado",
+    "successBody": "A nossa equipa irá confirmar a hora de levantamento por telefone ou email."
+  },
+  "reference": "Referência",
+  "favoriteAdded": "Guardado nos favoritos",
+  "favoriteRemoved": "Removido dos favoritos"
+}

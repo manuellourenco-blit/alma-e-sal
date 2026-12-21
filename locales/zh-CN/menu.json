@@ -1,0 +1,36 @@
+{
+  "title": "精选菜单",
+  "subtitle": "所有价格均以欧元（€）计价，已含法定增值税。如有食物过敏或饮食禁忌，请提前告知我们的团队。",
+  "categories": {
+    "all": "全部",
+    "starters": "开胃前菜",
+    "fish": "海鲜与鱼类",
+    "meat": "精选肉类",
+    "vegetarian": "素食料理",
+    "desserts": "手作甜点",
+    "drinks": "葡萄酒与饮品"
+  },
+  "badges": {
+    "featured": "招牌推荐",
+    "vegetarian": "素食",
+    "unavailable": "已售罄"
+  },
+  "bag": {
+    "title": "外卖自取订单",
+    "empty": "您的点单袋为空，请从菜单添加菜品以预约到店自取。",
+    "subtotal": "预估总额",
+    "paymentNote": "请于到店自取时在餐厅直接付款。",
+    "pickupDate": "自取日期",
+    "pickupTime": "自取时间",
+    "guestName": "您的姓名",
+    "guestEmail": "电子邮箱",
+    "guestPhone": "联系电话",
+    "notes": "备注或过敏信息",
+    "submit": "提交自取订单",
+    "successTitle": "订单已提交",
+    "successBody": "我们的团队将通过电话或邮件与您确认自取时间。"
+  },
+  "reference": "订单编号",
+  "favoriteAdded": "已加入收藏",
+  "favoriteRemoved": "已取消收藏"
+}
